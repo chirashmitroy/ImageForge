@@ -1,0 +1,15 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+requests>=2.32
+beautifulsoup4>=4.12
+lxml>=5.2
+Pillow>=10.4
+numpy>=1.26
+python-multipart>=0.0.9
+yt-dlp>=2025.1.1
+imageio-ffmpeg>=0.5.1
+# onnxruntime / onnxruntime-gpu is installed by scripts\setup.bat depending on whether an NVIDIA GPU is found.
+# Optional extras (not required for the built-in BRIA engine):
+#   rembg        -> alternative rembg model sessions
+#   playwright   -> JavaScript-rendered pages and the video "Deep scan" (then run: playwright install chromium; see DEEP_SCAN_SETUP.bat)

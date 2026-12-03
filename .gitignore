@@ -1,0 +1,30 @@
+# Python / tooling
+.venv/
+*.py[cod]
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Local files and secrets
+.env
+.env.*
+*.log
+launcher.log
+video_selftest.log
+
+# AI model files (big downloads)
+models/*.onnx
+models/*.onnx.data
+models/*.pth
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
